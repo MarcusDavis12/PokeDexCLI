@@ -1,3 +1,3 @@
-module github.com/MarcusDavis12/pokedex-cli
+module github.com/MarcusDavis12/pokedexcli
 
 go 1.27.4
